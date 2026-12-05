@@ -119,19 +119,18 @@ h2 {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(12rem, 27vw, 17.5rem);
+  grid-template-columns: minmax(0, 1fr) clamp(7rem, 15vw, 9rem);
   align-items: center;
-  gap: clamp(2rem, 6vw, 6rem);
-  margin-top: 2rem;
-  margin-bottom: 2.5rem;
-  padding: clamp(2rem, 5.6vw, 4.3rem);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin-block: 1.25rem 1.5rem;
+  padding: clamp(1.15rem, 2vw, 1.65rem) clamp(1.25rem, 3.2vw, 2.75rem);
   border: 1px solid var(--line);
   border-radius: 1.5rem;
   background: linear-gradient(120deg, #f2f7f4 25%, #e6efed);
 }
 
 .location {
-  margin-bottom: .85rem;
+  margin-bottom: .35rem;
   color: var(--accent-dark);
   font-size: .75rem;
   font-weight: 700;
@@ -140,15 +139,14 @@ h2 {
 }
 
 .hero h1 {
-  margin-bottom: .9rem;
-  font-size: clamp(3.25rem, 8vw, 6.6rem);
-  line-height: .98;
+  margin-bottom: .4rem;
+  font-size: clamp(2rem, 4.7vw, 2.75rem);
+  line-height: 1.1;
 }
 
 .hero-role {
-  margin-bottom: 1.6rem;
-  font-size: clamp(1rem, 2vw, 1.28rem);
-  line-height: 1.5;
+  margin-bottom: .8rem;
+  line-height: 1.45;
 }
 
 .hero-role strong {
@@ -198,9 +196,9 @@ h2 {
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  border: .45rem solid var(--paper);
-  border-radius: 1.2rem;
-  box-shadow: .65rem .65rem 0 #c4d9d3;
+  border: .35rem solid var(--paper);
+  border-radius: 1rem;
+  box-shadow: .45rem .45rem 0 #c4d9d3;
 }
 
 .availability {
@@ -416,9 +414,8 @@ h2 {
   }
 
   .hero {
-    grid-template-columns: minmax(0, 1fr) clamp(6rem, 25vw, 12rem);
-    gap: 1.25rem;
-    padding: 1.75rem;
+    grid-template-columns: minmax(0, 1fr) clamp(5rem, 18vw, 7rem);
+    padding: 1.15rem;
   }
 
   .page-section {
@@ -439,18 +436,15 @@ h2 {
 
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    margin-top: 1rem;
-    padding: 1.35rem;
+    gap: .75rem;
+    margin-block: 1rem 1.25rem;
+    padding: 1rem;
     border-radius: 1rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.9rem, 12vw, 4rem);
   }
 
   .portrait {
     grid-row: 1;
-    width: 7rem;
+    width: 4.75rem;
     border-width: .3rem;
     border-radius: .75rem;
     box-shadow: .35rem .35rem 0 #c4d9d3;
