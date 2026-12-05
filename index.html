@@ -2,86 +2,365 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="Yifan Gao, AI Research Scientist at FAIR within Meta Superintelligence Labs. Research, publications, and experience.">
     <title>Yifan Gao</title>
-
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126219209-1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'UA-126219209-1');
-    </script>
-
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
+    <link rel="stylesheet" href="css/style.css">
   </head>
-
-  <body>
-    <div class="container" id="container">
-      <!-- <a href="https://github.com/Yifan-Gao" class="github-corner"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#FD6C6C; color:#fff; position: absolute; top: 0; border: 0; right: 0;"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style> -->
-      <!-- Header -->
-      <div class="row">
-        <div class="col-sm-9">
-          <h1>Yifan Gao </h1>
-          <h4>AI Research Scientist, FAIR @ Meta Superintelligence Labs</a></h4>
-          <h4><i class="fa fa-home" aria-hidden="true"></i>&nbsp;&nbsp; San Francisco Bay Area, CA</h4>
-          <h4><i class="fa fa-envelope-o" aria-hidden="true"></i>&nbsp;&nbsp; <a href="mailto:yifangao95@gmail.com">Gmail: yifangao95@gmail.com</a></h4>
-          <!-- <h4><i class="fa fa-github-alt" aria-hidden="true"></i>&nbsp;&nbsp; <a href="https://github.com/Yifan-Gao">Github: Yifan-Gao</a></h4> -->
-          <h4><i class="fa fa-google" aria-hidden="true"></i>&nbsp;&nbsp; <a href="https://scholar.google.com.hk/citations?user=erdMFJwAAAAJ&hl=en">Google Scholar</a></h4>
-          <h4><i class="fa fa-linkedin" aria-hidden="true"></i>&nbsp;&nbsp; <a href="https://www.linkedin.com/in/yi-fan-gao/">LinkedIn</a></h4>
-        </div>
-        <div class="col-sm-3 personal-information">
-          <img src="data/yfgao.jpg" alt="Yifan Gao" width="200" height="200">
-        </div>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="#top">Yifan Gao</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+        </nav>
       </div>
+    </header>
 
-      <!-- Welcome Text -->
-      <div class="row-fluid content-header text-left">
-        <h2>Biography</h2>
-      </div>
-      <div class="row-fluid">
+    <main id="main" class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="location">San Francisco Bay Area, CA</p>
+          <h1 id="page-title">Yifan Gao</h1>
+          <p class="hero-role">AI Research Scientist<br><strong>FAIR @ Meta Superintelligence Labs</strong></p>
+          <ul class="contact-links" aria-label="Contact and profiles">
+            <li><a href="mailto:yifangao95@gmail.com">Email</a></li>
+            <li><a href="https://scholar.google.com/citations?hl=en&amp;user=erdMFJwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/yi-fan-gao/">LinkedIn</a></li>
+          </ul>
+        </div>
+        <img class="portrait" src="data/yfgao.jpg" alt="Yifan Gao" width="280" height="280">
+      </section>
+
+      <section class="page-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="section-body">
         <p>
-          Yifan is an AI Research Scientist at FAIR within Meta Superintelligence Labs, where he works on LLM Agents and contributes to Muse Spark 1.1.
+          Yifan is an AI Research Scientist at FAIR within Meta Superintelligence Labs, where he researches LLM agent evaluation, synthetic data, and recursive self-improvement. He is a core contributor to Muse Spark 1.1, 1.2, 1.3, and Muse Wonder (Full), and a contributor to Muse Spark Glimmer and Muse Spark Open.
         </p>
+        <aside class="availability" aria-label="Internship availability">
+          <strong>Internship availability</strong>
+          <p>Thank you for your interest. I’m unable to host interns at the moment.</p>
+        </aside>
         <p>
           Previously, he was a Senior Applied Scientist at Amazon, where he worked on Rufus foundation models across pre-training — including scaling laws, data mixtures, and evaluation — and post-training, including agentic RL, synthetic data, and rubric-based LLM judges.
         </p>
         <ul>
           <li>Pre-training: Led scaling-law and capability prediction recipes; guided architecture/training choices and data quality/mixture/curriculum; single-threaded owner for pre-training evaluations on shopping LLMs.</li>
           <li>Post-training &amp; eval: Shipped agentic RL models (rubric + RLVR + preference rewards) for Rufus; led cross-functional agentic evaluation, human labeling pipelines, and LLM-as-a-judge.</li>
-          <li>Track record: ~10 years across academia and industry building LLMs and QA/chatbots, with a strong publication record and extensive service as reviewer and area chair.</li>
         </ul>
         <p>
         Yifan obtained his Ph.D. in Computer Science at the <a href="http://www.cuhk.edu.hk">Chinese University of Hong Kong</a> under the supervision of <a href="https://scholar.google.com/citations?user=MXvC7tkAAAAJ&hl=en">Prof. Irwin King</a> and <a href="http://www.cse.cuhk.edu.hk/lyu/">Prof. Michael R. Lyu</a>. He interned at AWS AI Labs, Salesforce Research, and Tencent AI Lab during his Ph.D. study.
         </p>
-      </div>
-      <div class="row-fluid content-header text-left">
-        <h2>Experience</h2>
-      </div>
-      <div class="row">
-        <ul> 
+        </div>
+      </section>
+
+      <section class="page-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <h2 id="publications-title">Publications</h2>
+          <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&amp;user=erdMFJwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Full list on Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="section-body">
+          <p class="publication-note">* Equal contribution · &dagger; Intern I mentored</p>
+          <h3 class="publication-year">2026</h3>
+          <ul class="publication-list">
+            <li class="publication">
+              <h4 class="publication-title">MuSeToM: Multi-Sensory Evaluation of Belief Revision with Textual Cues Across Six Senses</h4>
+              <div class="publication-author">Chunkit Chan, Kawai Chung, Sze Heng Douglas Kwok, Yuxuan Liu, Yauwai Yim, Tianshi Zheng, Haochen Shi, Qing Zong, Wong Kai Chung, Pak Hin Lau, Calvin Yang, Yifan Gao, Xiaoman Pan, Ginny Wong, Simon See, Yangqiu Song</div>
+              <div class="publication-conf">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2611.16662">arXiv</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">Muse Glimmer 30B: An On-Device Agentic Model</h4>
+              <div class="publication-author">Arash Ebrahim Abtahizadeh, Muna Aghamelu, Adil Ahmed, et al.</div>
+              <div class="publication-conf">Meta technical report. <a href="https://arxiv.org/abs/2610.24628">arXiv</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">MultivationBench: A Benchmark for Multimodal Sequential Motivation Reasoning</h4>
+              <div class="publication-author">Kawai Chung, Chunkit Chan, Yauwai Yim, Yuxuan Liu, Haochen Shi, Weiqi Wang, Qing Zong, Tianshi Zheng, Yixuan Fu, Wong Kai Chung, Hao Liang, Yifan Gao, Xi Yang, Janet Hui-wen Hsiao, Yangqiu Song</div>
+              <div class="publication-conf">Findings of EMNLP 2026. <a href="https://aclanthology.org/2026.findings-emnlp.107/">Paper</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">SessionIntentBench: A Multi-task Inter-session Intention-shift Modeling Benchmark for E-commerce Customer Behavior Understanding</h4>
+              <div class="publication-author">Yuqi Yang, Weiqi Wang, Baixuan Xu, Wei Fan, Qing Zong, Chunkit Chan, Zheye Deng, Xin Liu, Yifan Gao, Changlong Yu, Chen Luo, Yang Li, Zheng Li, Qingyu Yin, Bing Yin, Yangqiu Song</div>
+              <div class="publication-conf">Findings of ACL 2026. <a href="https://aclanthology.org/2026.findings-acl.826/">Paper</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">PersonaAgent: Bridging Memory and Action for Personalized LLM Agents</h4>
+              <div class="publication-author">Weizhi Zhang, Xinyang Zhang, Chenwei Zhang, Liangwei Yang, Jingbo Shang, Zhepei Wei, Henry Peng Zou, Zijie Huang, Zhengyang Wang, Yifan Gao, Xiaoman Pan, Lian Xiong, Jingguo Liu, Philip S. Yu, Xian Li</div>
+              <div class="publication-conf">Findings of ACL 2026. <a href="https://aclanthology.org/2026.findings-acl.1315/">Paper</a> <a href="https://arxiv.org/abs/2506.06254">arXiv</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning</h4>
+              <div class="publication-author">Fengran Mo&dagger;, Yifan Gao, Sha Li, Hansi Zeng, Xin Liu, Zhaoxuan Tan, Xian Li, Jianshu Chen, Dakuo Wang, Meng Jiang</div>
+              <div class="publication-conf">Findings of ACL 2026. <a href="https://aclanthology.org/2026.findings-acl.443/">Paper</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">Shopping Reasoning Bench: An Expert-Authored Benchmark for Multi-Turn Conversational Shopping Assistants</h4>
+              <div class="publication-author">Shuxian Fan, Seonwoo Min, Youna Hu, Botao Xia, Jayakrishnan Unnikrishnan, Rowan Musselmann, Yifan Gao, Qingyu Yin, Priyanka Nigam, Bing Yin</div>
+              <div class="publication-conf">EMNLP 2026. <a href="https://aclanthology.org/2026.emnlp-main.1576/">Paper</a> <a href="https://arxiv.org/abs/2606.12608">arXiv</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">SynPlanResearch-R1: Encouraging Tool Exploration for Deep Research with Synthetic Plans</h4>
+              <div class="publication-author">Hansi Zeng, Zoey Li, Yifan Gao, Chenwei Zhang, Xiaoman Pan, Tao Yang, Fengran Mo, Jiacheng Lin, Xian Li, Jingbo Shang</div>
+              <div class="publication-conf">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2603.07853">arXiv</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">Leveraging Historical Information to Boost Retrieval-Augmented Generation in Conversations</h4>
+              <div class="publication-author">Fengran Mo&dagger;, Yifan Gao, Zhuofeng Wu, Xin Liu, Pei Chen, Zheng Li, Zhengyang Wang, Xian Li, Meng Jiang, Jian-Yun Nie</div>
+              <div class="publication-conf">Information Processing &amp; Management 63 (2), 2026. <a href="https://www.sciencedirect.com/science/article/pii/S0306457325003905">Paper</a></div>
+            </li>
+            <li class="publication">
+              <h4 class="publication-title">HeaPA: Difficulty-Aware Heap Sampling and On-Policy Query Augmentation for LLM Reinforcement Learning</h4>
+              <div class="publication-author">Weiqi Wang, Xin Liu, Binxuan Huang, Hejie Cui, Rongzhi Zhang, Changlong Yu, Shuowei Jin, Jingfeng Yang, Qingyu Yin, Zhengyang Wang, Zheng Li, Yifan Gao, Priyanka Nigam, Bing Yin, Lihong Li, Yangqiu Song</div>
+              <div class="publication-conf">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2601.22448">arXiv</a></div>
+            </li>
+          </ul>
+          <details class="publication-archive">
+            <summary>Earlier publications</summary>
+            <h3 class="publication-year">2025</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">M+: Extending MemoryLLM with Scalable Long-Term Memory</h4>
+                <div class="publication-author">Yu Wang&dagger;, Dmitry Krotov, Yuanzhe Hu, Yifan Gao, Wangchunshu Zhou, Julian McAuley, Dan Gutfreund, Rogerio Feris, Zexue He</div>
+                <div class="publication-conf">ICML 2025. <a href="https://arxiv.org/abs/2502.00592">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">EcomScriptBench: A Multi-task Benchmark for E-commerce Script Planning via Step-wise Intention-Driven Product Association</h4>
+                <div class="publication-author">Weiqi Wang, Limeng Cui, Xin Liu, Sreyashi Nag, Wenju Xu, Chen Luo, Sheikh Muhammad Sarwar, Yang Li, Hansu Gu, Hui Liu, Changlong Yu, Jiaxin Bai, Yifan Gao, Haiyang Zhang, Qi He, Shuiwang Ji, Yangqiu Song</div>
+                <div class="publication-conf">ACL 2025. <a href="https://arxiv.org/abs/2505.15196">arXiv</a> <a href="https://aclanthology.org/2025.acl-long.1/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">UniConv: Unifying Retrieval and Response Generation for Large Language Model in Conversation</h4>
+                <div class="publication-author">Fengran Mo&dagger;, Yifan Gao, Chuan Meng, Xin Liu, Zhuofeng Wu, Kelong Mao, Zhengyang Wang, Pei Chen, Zheng Li, Xian Li, Bing Yin, Meng Jiang</div>
+                <div class="publication-conf">ACL 2025. <a href="https://arxiv.org/abs/2507.07030">arXiv</a> <a href="https://aclanthology.org/2025.acl-long.344/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Aligning Large Language Models with Implicit Preferences from User-Generated Content</h4>
+                <div class="publication-author">Zhaoxuan Tan, Zheng Li, Tianyi Liu, Haodong Wang, Hyokun Yun, Ming Zeng, Pei Chen, Zhihan Zhang, Yifan Gao, Ruijie Wang, Priyanka Nigam, Bing Yin, Meng Jiang</div>
+                <div class="publication-conf">ACL 2025. <a href="https://arxiv.org/abs/2506.04463">arXiv</a> <a href="https://aclanthology.org/2025.acl-long.384/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Hephaestus: Improving Fundamental Agent Capabilities of Large Language Models through Continual Pre-Training</h4>
+                <div class="publication-author">Yuchen Zhuang, Jingfeng Yang, Haoming Jiang, Xin Liu, Kewei Cheng, Sanket Lokegaonkar, Yifan Gao, Qing Ping, Tianyi Liu, Binxuan Huang, Zheng Li, Zhengyang Wang, Pei Chen, Ruijie Wang, Rongzhi Zhang, Nasser Zalmout, Priyanka Nigam, Bing Yin, Chao Zhang</div>
+                <div class="publication-conf">NAACL 2025. <a href="https://arxiv.org/abs/2502.06589">arXiv</a> <a href="https://aclanthology.org/2025.naacl-long.308/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">ALERT: An LLM-powered Benchmark for Automatic Evaluation of Recommendation Explanations</h4>
+                <div class="publication-author">Yichuan Li, Xinyang Zhang, Chenwei Zhang, Mao Li, Tianyi Liu, Pei Chen, Yifan Gao, Kyumin Lee, Kaize Ding, Zhengyang Wang, Zhihan Zhang, Jingbo Shang, Xian Li, Trishul Chilimbi</div>
+                <div class="publication-conf">NAACL 2025. <a href="https://aclanthology.org/2025.naacl-long.137/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">IHEval: Evaluating Language Models on Following the Instruction Hierarchy</h4>
+                <div class="publication-author">Zhihan Zhang, Shiyang Li, Zixuan Zhang, Xin Liu, Haoming Jiang, Xianfeng Tang, Yifan Gao, Zheng Li, Haodong Wang, Zhaoxuan Tan, Yichuan Li, Qingyu Yin, Bing Yin, Meng Jiang</div>
+                <div class="publication-conf">NAACL 2025. <a href="https://arxiv.org/abs/2502.08745">arXiv</a> <a href="https://aclanthology.org/2025.naacl-long.425/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Can Language Models Follow Multiple Turns of Entangled Instructions?</h4>
+                <div class="publication-author">Chi Han, Xin Liu, Haodong Wang, Shiyang Li, Jingfeng Yang, Haoming Jiang, Zhengyang Wang, Qingyu Yin, Liang Qiu, Changlong Yu, Yifan Gao, Zheng Li, Bing Yin, Jingbo Shang, Heng Ji</div>
+                <div class="publication-conf">Findings of EMNLP 2025. <a href="https://aclanthology.org/2025.findings-emnlp.1387/">Paper</a> <a href="https://arxiv.org/abs/2503.13222">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">END: Early Noise Dropping for Efficient and Effective Context Denoising</h4>
+                <div class="publication-author">Hongye Jin, Pei Chen, Jingfeng Yang, Zhengyang Wang, Fangran Mo, Jinghan Zhang, Meng Jiang, Yifan Gao, Binxuan Huang, Xinyang Zhang, Zheng Li, Tianyi Liu, Huasheng Li, Bing Yin</div>
+                <div class="publication-conf">arXiv 2025. <a href="https://arxiv.org/abs/2502.18915">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Scaling Laws for Predicting Downstream Performance in LLMs</h4>
+                <div class="publication-author">Yangyi Chen, Binxuan Huang, Yifan Gao, Zhengyang Wang, Jingfeng Yang, Heng Ji</div>
+                <div class="publication-conf">Transactions on Machine Learning Research, 2025. <a href="https://arxiv.org/abs/2410.08527">arXiv</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2024</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Large Language Models Are Poor Clinical Decision-Makers: A Comprehensive Benchmark</h4>
+                <div class="publication-author">Fenglin Liu, Zheng Li, Hongjian Zhou, Qingyu Yin, Jingfeng Yang, Xianfeng Tang, Chen Luo, Ming Zeng, Haoming Jiang, Yifan Gao, Priyanka Nigam, Sreyashi Nag, Bing Yin, Yining Hua, Xuan Zhou, Omid Rohanian, Anshul Thakur, Lei Clifton, David A. Clifton</div>
+                <div class="publication-conf">EMNLP 2024. <a href="https://aclanthology.org/2024.emnlp-main.759/">Paper</a> <a href="https://arxiv.org/abs/2405.00716">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">MEMORYLLM: Toward Self-Updating Large Language Models</h4>
+                <div class="publication-author">Yu Wang&dagger;, Yifan Gao, Xiusi Chen, Haoming Jiang, Shiyang Li, Jingfeng Yang, Qingyu Yin, Zheng Li, Xian Li, Bing Yin, Jingbo Shang, Julian McAuley</div>
+                <div class="publication-conf">ICML 2024. <a href="https://arxiv.org/abs/2402.04624">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Inductive or Deductive? Rethinking the Fundamental Reasoning Abilities of LLMs</h4>
+                <div class="publication-author">Kewei Cheng, Jingfeng Yang, Haoming Jiang, Zhengyang Wang, Binxuan Huang, Ruirui Li, Shiyang Li, Zheng Li, Yifan Gao, Xian Li, Bing Yin, Yizhou Sun</div>
+                <div class="publication-conf">arXiv 2024. <a href="https://arxiv.org/abs/2408.00114">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">COSMO: A Large-Scale E-commerce Common Sense Knowledge Generation and Serving System at Amazon</h4>
+                <div class="publication-author">Changlong Yu, Xin Liu, Jefferson Maia, Tianyu Cao, Yang Li, Yifan Gao, Yangqiu Song, Rahul Goutam, Haiyang Zhang, Bing Yin, Zheng Li</div>
+                <div class="publication-conf">SIGMOD 2024. <a href="https://assets.amazon.science/8f/0a/0bfafe8843bf98a007a5328f2ae2/cosmo-a-large-scale-e-commerce-common-sense-knowledge-generation-and-serving-system-at-amazon.pdf">PDF</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Shopping MMLU: A Massive Multi-Task Online Shopping Benchmark for Large Language Models</h4>
+                <div class="publication-author">Yilun Jin, Zheng Li, Chenwei Zhang, Tianyu Cao, Yifan Gao, Pratik Jayarao, Mao Li, Xin Liu, Ritesh Sarkhel, Xianfeng Tang, Haodong Wang, Zhengyang Wang, Wenju Xu, Jingfeng Yang, Qingyu Yin, Xian Li, Priyanka Nigam, Yi Xu, Kai Chen, Qiang Yang, Meng Jiang, Bing Yin</div>
+                <div class="publication-conf">NeurIPS 2024 Benchmark Track. <a href="https://arxiv.org/abs/2410.20745">arXiv</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2023</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Enhancing User Intent Capture in Session-Based Recommendation with Attribute Patterns</h4>
+                <div class="publication-author">Xin Liu, Zheng Li, Yifan Gao, Jingfeng Yang, Tianyu Cao, Zhengyang Wang, Bing Yin, Yangqiu Song</div>
+                <div class="publication-conf">NeurIPS 2023. <a href="https://arxiv.org/abs/2312.16199">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Improving Consistency for Text Summarization with Energy Functions</h4>
+                <div class="publication-author">Qi Zeng, Qingyu Yin, Zheng Li, Yifan Gao, Sreyashi Nag, Zhengyang Wang, Bing Yin, Heng Ji, Chao Zhang</div>
+                <div class="publication-conf">EMNLP 2023 (Findings). <a href="https://aclanthology.org/2023.findings-emnlp.798.pdf">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Knowledge-Selective Pretraining for Attribute Value Extraction</h4>
+                <div class="publication-author">Hui Liu, Qingyu Yin, Zhengyang Wang, Chenwei Zhang, Haoming Jiang, Yifan Gao, Zheng Li, Xian Li, Chao Zhang, Bing Yin, William Yang Wang, Xiaodan Zhu</div>
+                <div class="publication-conf">EMNLP 2023 (Findings). <a href="https://aclanthology.org/2023.findings-emnlp.542/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Situated Natural Language Explanations</h4>
+                <div class="publication-author">Zining Zhu, Haoming Jiang, Jingfeng Yang, Sreyashi Nag, Chao Zhang, Jie Huang, Yifan Gao, Frank Rudzicz, Bing Yin</div>
+                <div class="publication-conf">arXiv:2308.14115. <a href="https://arxiv.org/abs/2308.14115">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">CCGen: Explainable Complementary Concept Generation in E-Commerce</h4>
+                <div class="publication-author">Jie Huang&dagger;, Yifan Gao, Zheng Li, Jingfeng Yang, Yangqiu Song, Chao Zhang, Zining Zhu, Haoming Jiang, Kevin Chen-Chuan Chang, Bing Yin</div>
+                <div class="publication-conf">arXiv:2305.11480. <a href="https://arxiv.org/abs/2305.11480">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Self-Consistent Chain-of-Thought Distillation</h4>
+                <div class="publication-author">Peifeng Wang, Zhengyang Wang, Zheng Li, Yifan Gao, Bing Yin and Xiang Ren</div>
+                <div class="publication-conf">ACL 2023, Outstanding Paper Award. <a href="https://aclanthology.org/2023.acl-long.304/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Graph Reasoning for Question Answering with Triplet Retrieval</h4>
+                <div class="publication-author">Shiyang Li&dagger;, Yifan Gao, Haoming Jiang, Qingyu Yin, Zheng Li, Xifeng Yan, Chao Zhang and Bing Yin</div>
+                <div class="publication-conf">ACL 2023 (Findings). <a href="https://aclanthology.org/2023.findings-acl.208.pdf">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">FolkScope: Intention Knowledge Graph Construction for Discovering E-commerce Commonsense</h4>
+                <div class="publication-author">Changlong Yu, Weiqi Wang, Xin Liu, Jiaxin Bai, Yangqiu Song, Zheng Li, Yifan Gao, Tianyu Cao, Bing Yin</div>
+                <div class="publication-conf">ACL 2023 (Findings). <a href="https://aclanthology.org/2023.findings-acl.76/">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Improving Task Generalization via Unified Schema Prompt</h4>
+                <div class="publication-author">Wanjun Zhong, Yifan Gao, Ning Ding, Zhiyuan Liu, Ming Zhou, Jiahai Wang, Jian Yin, Nan Duan</div>
+                <div class="publication-conf">AI Open, 2023. <a href="https://www.sciencedirect.com/science/article/pii/S266665102300013X">Paper</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2022</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Query Attribute Recommendation at Amazon Search</h4>
+                <div class="publication-author">Chen Luo, William Headean, Neela Avudaiappan, Haoming Jiang, Tianyu Cao, Qingyu Yin, Yifan Gao, Zheng Li, Rahul Goutam, Haiyang Zhang, Bing Yin</div>
+                <div class="publication-conf">RecSys 2022 (Industry Talk Proposal). <a href="https://www.amazon.science/publications/query-attribute-recommendation-at-amazon-search">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">ProQA: Structural Prompt-based Pre-training for Unified Question Answering</h4>
+                <div class="publication-author">Wanjun Zhong*, Yifan Gao*, Ning Ding, Yujia Qin, Zhiyuan Liu, Ming Zhou, Jiahai Wang, Jian Yin, Nan Duan</div>
+                <div class="publication-conf">NAACL 2022. <a href="https://arxiv.org/pdf/2205.04040.pdf">arXiv</a> <a href="https://aclanthology.org/2022.naacl-main.313/">Paper</a> <a href="https://github.com/zhongwanjun/ProQA">Code</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Retrieval-Augmented Multilingual Keyphrase Generation with Retriever-Generator Iterative Training</h4>
+                <div class="publication-author">Yifan Gao, Qingyu Yin, Zheng Li, Rui Meng, Tong Zhao, Bing Yin, Irwin King, Michael R. Lyu</div>
+                <div class="publication-conf">NAACL 2022 (Findings). <a href="https://arxiv.org/pdf/2205.10471.pdf">arXiv</a> <a href="https://aclanthology.org/2022.findings-naacl.92/">Paper</a> <a href="https://github.com/Yifan-Gao/multilingual_keyphrase_generation">Code</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2021</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Open-Retrieval Conversational Machine Reading</h4>
+                <div class="publication-author">Yifan Gao, Jingjing Li, Chien-Sheng Wu, Michael R. Lyu, Irwin King</div>
+                <div class="publication-conf">arXiv:2102.08633. <a href="https://arxiv.org/abs/2102.08633">arXiv</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Answering Ambiguous Questions through Generative Evidence Fusion and Round-Trip Prediction</h4>
+                <div class="publication-author">Yifan Gao, Henghui Zhu, Patrick Ng, Cicero Nogueira dos Santos, Zhiguo Wang, Feng Nan, Dejiao Zhang, Ramesh Nallapati, Andrew O. Arnold, Bing Xiang</div>
+                <div class="publication-conf">ACL 2021. <a href="https://arxiv.org/abs/2011.13137">arXiv</a> <a href="https://github.com/amzn/refuel-open-domain-qa">Code</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Teaching Machines to Ask and Answer Questions: Knowledge Assessment and Information Acquisition in Reading Comprehension</h4>
+                <div class="publication-author">Yifan Gao</div>
+                <div class="publication-conf">Ph.D. thesis, Chinese University of Hong Kong, 2021. <a href="data/thesis_yifangao.pdf">PDF</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2020</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Discern: Discourse-Aware Entailment Reasoning Network for Conversational Machine Reading</h4>
+                <div class="publication-author">Yifan Gao, Chien-Sheng Wu, Jingjing Li, Shafiq Joty, Steven C.H. Hoi, Caiming Xiong, Irwin King, Michael R. Lyu</div>
+                <div class="publication-conf">EMNLP 2020. <a href="https://www.aclweb.org/anthology/2020.emnlp-main.191.pdf">Paper</a> <a href="https://github.com/Yifan-Gao/Discern">Code</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Explicit Memory Tracker with Coarse-to-Fine Reasoning for Conversational Machine Reading</h4>
+                <div class="publication-author">Yifan Gao, Chien-Sheng Wu, Shafiq Joty, Caiming Xiong, Richard Socher, Irwin King, Michael R. Lyu, Steven C.H. Hoi</div>
+                <div class="publication-conf">ACL 2020. <a href="https://www.aclweb.org/anthology/2020.acl-main.88/">Paper</a> <a href="https://github.com/Yifan-Gao/explicit_memory_tracker">Code</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Dialogue Generation on Infrequent Sentence Functions via Structured Meta-Learning</h4>
+                <div class="publication-author">Yifan Gao, Piji Li, Wei Bi, Xiaojiang Liu, Michael R. Lyu, Irwin King</div>
+                <div class="publication-conf">Findings of ACL: EMNLP 2020. <a href="https://arxiv.org/abs/2010.01495">arXiv</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2019</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Interconnected Question Generation with Coreference Alignment and Conversation Flow Modeling</h4>
+                <div class="publication-author">Yifan Gao, Piji Li, Irwin King, Michael R. Lyu</div>
+                <div class="publication-conf">ACL 2019. <a href="https://www.aclweb.org/anthology/P19-1480.pdf">Paper</a> <a href="https://github.com/Yifan-Gao/conversational-QG">Code</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Improving Question Generation With to the Point Context</h4>
+                <div class="publication-author">Jingjing Li*, Yifan Gao*, Lidong Bing, Irwin King, Michael R. Lyu</div>
+                <div class="publication-conf">EMNLP 2019. <a href="https://www.aclweb.org/anthology/D19-1317.pdf">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Difficulty Controllable Generation of Reading Comprehension Questions</h4>
+                <div class="publication-author">Yifan Gao, Lidong Bing, Wang Chen, Irwin King, Michael R. Lyu</div>
+                <div class="publication-conf">IJCAI 2019. <a href="https://www.ijcai.org/Proceedings/2019/0690.pdf">Paper</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Generating Distractors for Reading Comprehension Questions from Real Examinations</h4>
+                <div class="publication-author">Yifan Gao, Lidong Bing, Piji Li, Irwin King and Michael R. Lyu</div>
+                <div class="publication-conf">AAAI 2019. <a href="https://aaai.org/ojs/index.php/AAAI/article/view/4606">Paper</a> <a href="https://github.com/Yifan-Gao/Distractor-Generation-RACE">Code</a></div>
+              </li>
+              <li class="publication">
+                <h4 class="publication-title">Title-Guided Encoding for Keyphrase Generation</h4>
+                <div class="publication-author">Wang Chen, Yifan Gao, Jiani Zhang, Irwin King, Michael R. Lyu</div>
+                <div class="publication-conf">AAAI 2019. <a href="https://aaai.org/ojs/index.php/AAAI/article/view/4587">Paper</a></div>
+              </li>
+            </ul>
+            <h3 class="publication-year">2017</h3>
+            <ul class="publication-list">
+              <li class="publication">
+                <h4 class="publication-title">Learning Multi-Level Features for Sensor-Based Human Action Recognition</h4>
+                <div class="publication-author">Yan Xu, Zhengyang Shen, Xin Zhang, Yifan Gao, Shujian Deng, Yipei Wang, Yubo Fan, Eric I-Chao Chang</div>
+                <div class="publication-conf">Pervasive and Mobile Computing 40, 2017. <a href="https://doi.org/10.1016/j.pmcj.2017.07.001">Paper</a></div>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </section>
+
+      <section class="page-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">Experience</h2>
+        </div>
+        <div class="section-body timeline">
+        <ul>
           <li>
-            <strong>AI Research Scientist, FAIR @ Meta Superintelligence Labs</strong> — Menlo Park, CA <span class="pull-right">2026-Present</span>
+            <strong>AI Research Scientist, FAIR @ Meta Superintelligence Labs</strong> — Menlo Park, CA <span class="entry-date">2026–Present</span>
             <ul>
-              <li>Building LLM agents toward superintelligence | Muse Spark 1.1</li>
+              <li>Core contributor to Muse Spark 1.1, 1.2, 1.3, and Muse Wonder (Full)</li>
+              <li>Contributor to Muse Spark Glimmer and Muse Spark Open</li>
+              <li>Research on LLM agent evaluation, synthetic data, and recursive self-improvement</li>
             </ul>
           </li>
           <li>
-            <strong>Senior Applied Scientist, <a href="https://www.aboutamazon.com/news/retail/amazon-rufus">Amazon Rufus LLM</a></strong> — Palo Alto, CA <span class="pull-right">2022–2026</span>
+            <strong>Senior Applied Scientist, <a href="https://www.aboutamazon.com/news/retail/amazon-rufus">Amazon Rufus LLM</a></strong> — Palo Alto, CA <span class="entry-date">2022–2026</span>
             <div><strong>Rufus Post-training, Agent &amp; Evaluation</strong></div>
             <ul>
               <li>Focused on agentic reinforcement learning for Rufus (global/query-level rubrics, RLVR, agentic search), enabling personalized recommendations, comparisons, and product Q&amp;A. <a href="https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features">[Amazon News]</a></li>
@@ -96,27 +375,27 @@
               <li>Led the pre-training evaluation suite; defined base-model capability measurements and shopping-critical benchmarks (e.g., <a href="https://arxiv.org/abs/2410.20745">[Shopping MMLU - NeurIPS Paper]</a>, <a href="https://amazon-kddcup24.github.io/">[Amazon KDD Cup]</a>) and established evaluation principles and a customer-behavior benchmark suite to guide behavior-focused pre-training.</li>
               <li>Delivered Rufus base models (ultra-sparse MoE) that match or exceed leading open models (e.g., DeepSeek-V3-Base, Kimi-K2-Base) across key benchmarks (MMLU, MMLU-Pro, Math) and internal shopping benchmarks.</li>
             </ul>
-            <div><strong>Applied Scientist, Amazon A9 Search</strong> <span class="pull-right">2022–2023</span></div>
+            <div><strong>Applied Scientist, Amazon A9 Search</strong> <span class="entry-date">2022–2023</span></div>
             <ul>
               <li>Led a retrieval-augmented media query parsing model and a million-scale media knowledge graph, driving major gains in title/author recognition and search relevance and delivering multi-million revenue impact. <a href="https://assets.amazon.science/8f/0a/0bfafe8843bf98a007a5328f2ae2/cosmo-a-large-scale-e-commerce-common-sense-knowledge-generation-and-serving-system-at-amazon.pdf">[COSMO KG]</a></li>
             </ul>
           </li>
           <li>
-            <strong>Applied Scientist Intern, AWS AI Labs</strong> <span class="pull-right">2020 Summer</span>
+            <strong>Applied Scientist Intern, AWS AI Labs</strong> <span class="entry-date">2020 Summer</span>
             <ul>
               <li>Collaborators: Henghui Zhu, Patrick Ng, Cicero Nogueira dos Santos, Zhiguo Wang, Feng Nan, Ramesh Nallapati</li>
               <li>Proposed a generative evidence fusion approach for ambiguous open-domain question answering, published in <a href="https://arxiv.org/abs/2011.13137">ACL 2021</a>, and ranked 1st on the <a href="https://nlp.cs.washington.edu/ambigqa/leaderboard.html">AmbigQA Leaderboard</a> (Oct. 2020).</li>
             </ul>
           </li>
           <li>
-            <strong>Research Intern, Salesforce Research</strong> <span class="pull-right">2019 Fall</span>
+            <strong>Research Intern, Salesforce Research</strong> <span class="entry-date">2019 Fall</span>
             <div>Collaborators: Chien-Sheng (Jason) Wu, Shafiq Joty, Steven C.H. Hoi</div>
             <ul>
               <li>Worked on implicative reasoning in conversational machine reading and proposed a new method to explicitly track entailment states in multi-turn interactions, published in <a href="https://www.aclweb.org/anthology/2020.acl-main.88/">ACL 2020</a>, and ranked 1st on the <a href="https://sharc-data.github.io/leaderboard.html">ShARC Leaderboard</a>.</li>
             </ul>
           </li>
           <li>
-            <strong>PhD Student, Chinese University of Hong Kong</strong> <span class="pull-right">2017–2021</span>
+            <strong>PhD Student, Chinese University of Hong Kong</strong> <span class="entry-date">2017–2021</span>
             <div>During my PhD study, I teach machines to <b>ask</b> and <b>answer</b> reading comprehension questions driven by two goals:</div>
             <ul>
               <li><b>Knowledge Assessment</b>: Asking questions is an effective approach to assess the understanding of users towards a passage of text. I work on 1) how to ask questions with different levels of difficulty <a href="https://arxiv.org/abs/1807.03586">[IJCAI'19]</a>; 2) how to ask interconnected questions in a conversation for interactiveness and persistence <a href="https://arxiv.org/abs/1906.06893">[ACL'19]</a>, and 3) how to generate distractors (wrong options) in multiple-choice reading comprehension questions <a href="https://arxiv.org/abs/1809.02768">[AAAI'19]</a>.</li>
@@ -124,14 +403,17 @@
             </ul>
           </li>
         </ul>
-      </div>
-      <div class="row-fluid content-header text-left">
-        <h2>Education</h2>
-      </div>
-      <div class="row">
+        </div>
+      </section>
+
+      <section class="page-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <h2 id="education-title">Education</h2>
+        </div>
+        <div class="section-body timeline">
         <ul>
           <li>
-            <strong>Chinese University of Hong Kong</strong> — Hong Kong <span class="pull-right">2017–2021</span>
+            <strong>Chinese University of Hong Kong</strong> — Hong Kong <span class="entry-date">2017–2021</span>
             <div>Ph.D. in Computer Science</div>
             <div>
               Advisors:
@@ -145,533 +427,34 @@
             <div>Thesis: <a href="https://dl.acm.org/doi/abs/10.5555/AAI29186286">Teaching Machines to Ask and Answer Questions</a></div>
           </li>
           <li>
-            <strong>Beihang University</strong> — Beijing <span class="pull-right">2013–2017</span>
+            <strong>Beihang University</strong> — Beijing <span class="entry-date">2013–2017</span>
             <div>B.Eng. in Electronic and Information Engineering</div>
           </li>
           <li>
-            <strong>Technische Universität Darmstadt</strong> — Darmstadt <span class="pull-right">2016</span>
+            <strong>Technische Universität Darmstadt</strong> — Darmstadt <span class="entry-date">2016</span>
             <div>Exchange Student, Computer Science</div>
           </li>
         </ul>
-      </div>
-      <div class="row-fluid content-header text-left">
-        <h2>Publications & Preprints</h2>
-      </div>
-      <div class="row">
-        <h4><i class="fa fa-google" aria-hidden="true"></i>&nbsp;&nbsp; <a href="https://scholar.google.com.hk/citations?user=erdMFJwAAAAJ&hl=en">Google Scholar</a></h4>
-      </div>
-      <div class="row">
-        <p><em>*: equal contribution; &dagger;: intern that I mentored</em></p>
-      </div>
-      <div class="row">
-        <ul>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'26] Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning</b>
-            </div>
-            <div class="publication-author">
-              Fengran Mo&dagger;, Yifan Gao, Sha Li, Hansi Zeng, Xin Liu, Zhaoxuan Tan, Xian Li, Jianshu Chen, Dakuo Wang, Meng Jiang
-            </div>
-            <div class="publication-conf">
-              ACL 2026 Findings.
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'26] SessionIntentBench: A Multi-task Inter-session Intention-shift Modeling Benchmark for E-commerce Customer Behavior Understanding</b>
-            </div>
-            <div class="publication-author">
-              Yuqi Yang, Weiqi Wang, Baixuan Xu, Wei Fan, Qing Zong, Chunkit Chan, Zheye Deng, Xin Liu, Yifan Gao, Changlong Yu, Chen Luo, Yang Li, Zheng Li, Qingyu Yin, Bing Yin, et al.
-            </div>
-            <div class="publication-conf">
-              ACL 2026 Findings.
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'26] PersonaAgent: Bridging Memory and Action for Personalized LLM Agents</b>
-            </div>
-            <div class="publication-author">
-              Weizhi Zhang, Xinyang Zhang, Chenwei Zhang, Liangwei Yang, Jingbo Shang, Zhepei Wei, Henry Peng Zou, Zijie Huang, Zhengyang Wang, Yifan Gao, Xiaoman Pan, Lian Xiong, Jingguo Liu, Philip S. Yu, Xian Li
-            </div>
-            <div class="publication-conf">
-              ACL 2026 Findings.
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ICML'25] M+: Extending MemoryLLM with Scalable Long-Term Memory</b>
-            </div>
-            <div class="publication-author">
-              Yu Wang&dagger;, Dmitry Krotov, Yuanzhe Hu, Yifan Gao, Wangchunshu Zhou, Julian McAuley, Dan Gutfreund, Rogerio Feris, Zexue He
-            </div>
-            <div class="publication-conf">
-              ICML 2025. <a href="https://arxiv.org/abs/2502.00592">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'25] EcomScriptBench: A Multi-task Benchmark for E-commerce Script Planning via Step-wise Intention-Driven Product Association</b>
-            </div>
-            <div class="publication-author">
-              Weiqi Wang, Limeng Cui, Xin Liu, Sreyashi Nag, Wenju Xu, Chen Luo, Sheikh Muhammad Sarwar, Yang Li, Hansu Gu, Hui Liu, Changlong Yu, Jiaxin Bai, Yifan Gao, Haiyang Zhang, Qi He, Shuiwang Ji, Yangqiu Song
-            </div>
-            <div class="publication-conf">
-              ACL 2025. <a href="https://arxiv.org/abs/2505.15196">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'25] UniConv: Unifying Retrieval and Response Generation for Large Language Model in Conversation</b>
-            </div>
-            <div class="publication-author">
-              Fengran Mo&dagger;, Yifan Gao, Chuan Meng, Xin Liu, Zhuofeng Wu, Kelong Mao, Zhengyang Wang, Pei Chen, Zheng Li, Xian Li, Bing Yin, Meng Jiang
-            </div>
-            <div class="publication-conf">
-              ACL 2025. <a href="https://arxiv.org/abs/2507.07030">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'25] Aligning Large Language Models with Implicit Preferences from User-Generated Content</b>
-            </div>
-            <div class="publication-author">
-              Zhaoxuan Tan, Zheng Li, Tianyi Liu, Haodong Wang, Hyokun Yun, Ming Zeng, Pei Chen, Zhihan Zhang, Yifan Gao, Ruijie Wang, Priyanka Nigam, Bing Yin, Meng Jiang
-            </div>
-            <div class="publication-conf">
-              ACL 2025. <a href="https://arxiv.org/abs/2506.04463">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NAACL'25] Hephaestus: Improving Fundamental Agent Capabilities of Large Language Models through Continual Pre-Training</b>
-            </div>
-            <div class="publication-author">
-              Yuchen Zhuang, Jingfeng Yang, Haoming Jiang, Xin Liu, Kewei Cheng, Sanket Lokegaonkar, Yifan Gao, Qing Ping, Tianyi Liu, Binxuan Huang, Zheng Li, Zhengyang Wang, Pei Chen, Ruijie Wang, Rongzhi Zhang, Nasser Zalmout, Priyanka Nigam, Bing Yin, Chao Zhang
-            </div>
-            <div class="publication-conf">
-              NAACL 2025. <a href="https://arxiv.org/abs/2502.06589">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NAACL'25] ALERT: An LLM-powered Benchmark for Automatic Evaluation of Recommendation Explanations</b>
-            </div>
-            <div class="publication-author">
-              Yichuan Li, Xinyang Zhang, Chenwei Zhang, Mao Li, Tianyi Liu, Pei Chen, Yifan Gao, Kyumin Lee, Kaize Ding, Zhengyang Wang, Zhihan Zhang, Xian Li, Trishul Chilimbi
-            </div>
-            <div class="publication-conf">
-              NAACL 2025. <a href="https://aclanthology.org/2025.naacl-long.137/">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NAACL'25] IHEval: Evaluating Language Models on Following the Instruction Hierarchy</b>
-            </div>
-            <div class="publication-author">
-              Zhihan Zhang, Shiyang Li, Zixuan Zhang, Xin Liu, Haoming Jiang, Xianfeng Tang, Yifan Gao, Zheng Li, Haodong Wang, Zhaoxuan Tan, Yichuan Li, Qingyu Yin, Bing Yin, Meng Jiang
-            </div>
-            <div class="publication-conf">
-              NAACL 2025. <a href="https://arxiv.org/abs/2502.08745">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'25-Findings] Can Language Models Follow Multiple Turns of Entangled Instructions?</b>
-            </div>
-            <div class="publication-author">
-              Chi Han, Xin Liu, Haodong Wang, Shiyang Li, Jingfeng Yang, Haoming Jiang, Zhengyang Wang, Qingyu Yin, Liang Qiu, Changlong Yu, Yifan Gao, Zheng Li, Bing Yin, Jingbo Shang, Heng Ji
-            </div>
-            <div class="publication-conf">
-              EMNLP 2025 (Findings). <a href="https://arxiv.org/abs/2502.08745">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ArXiv'25] END: Early Noise Dropping for Efficient and Effective Context Denoising</b>
-            </div>
-            <div class="publication-author">
-              Hongye Jin, Pei Chen, Jingfeng Yang, Zhengyang Wang, Meng Jiang, Yifan Gao, Binxuan Huang, Xinyang Zhang, Zheng Li, Tianyi Liu, Huasheng Li, Bing Yin
-            </div>
-            <div class="publication-conf">
-              arXiv 2025. <a href="https://arxiv.org/abs/2502.18915">[arxiv]</a>
-            </div>
-          </li>
-        </ul>
-        <div style="margin: 10px 0;">
-          <button id="toggle-papers-btn" onclick="togglePapers()" style="background:none;border:1px solid #999;padding:4px 12px;cursor:pointer;border-radius:3px;font-size:14px;">Show all papers</button>
         </div>
-        <ul id="extra-papers" style="display:none;">
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ArXiv'25] Personaagent: When Large Language Model Agents Meet Personalization at Test Time</b>
-            </div>
-            <div class="publication-author">
-              Weizhi Zhang, Xinyang Zhang, Chenwei Zhang, Liangwei Yang, Jingbo Shang, Zhepei Wei, Henry Peng Zou, Zijie Huang, Zhengyang Wang, Yifan Gao, Xiaoman Pan, Lian Xiong, Jingguo Liu, Philip S Yu, Xian Li
-            </div>
-            <div class="publication-conf">
-              arXiv 2025. <a href="https://arxiv.org/pdf/2506.06254">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[Information Processing &amp; Management] Leveraging Historical Information to Boost Retrieval-Augmented Generation in Conversations</b>
-            </div>
-            <div class="publication-author">
-              Fengran Mo&dagger;, Yifan Gao, Zhuofeng Wu, Xin Liu, Pei Chen, Zheng Li, Zhengyang Wang, Xian Li, Meng Jiang, Jian-Yun Nie
-            </div>
-            <div class="publication-conf">
-              Information Processing &amp; Management. <a href="https://www.sciencedirect.com/science/article/pii/S0306457325003905">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'24] Large Language Models in Clinic: A Comprehensive Benchmark</b>
-            </div>
-            <div class="publication-author">
-              Fenglin Liu, Zheng Li, Hongjian Zhou, Qingyu Yin, Jingfeng Yang, Xianfeng Tang, Chen Luo, Ming Zeng, Haoming Jiang, Yifan Gao, Priyanka Nigam, Sreyashi Nag, Bing Yin, Yining Hua, Xuan Zhou, Omid Rohanian, Anshul Thakur, Lei Clifton, David A. Clifton
-            </div>
-            <div class="publication-conf">
-              EMNLP 2024. <a href="https://arxiv.org/abs/2405.00716">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[TMLR'25] Scaling Laws for Predicting Downstream Performance in LLMs</b>
-            </div>
-            <div class="publication-author">
-              Yangyi Chen, Binxuan Huang, Yifan Gao, Zhengyang Wang, Jingfeng Yang, Heng Ji
-            </div>
-            <div class="publication-conf">
-              Transactions on Machine Learning Research, 2025. <a href="https://arxiv.org/abs/2410.08527">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ICML'24] MEMORYLLM: Toward Self-Updating Large Language Models</b>
-            </div>
-            <div class="publication-author">
-              Yu Wang&dagger;, Yifan Gao, Xiusi Chen, Haoming Jiang, Shiyang Li, Jingfeng Yang, Qingyu Yin, Zheng Li, Xian Li, Bing Yin, Jingbo Shang, Julian McAuley
-            </div>
-            <div class="publication-conf">
-              ICML 2024. <a href="https://arxiv.org/abs/2402.04624">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[arXiv'24] Inductive or Deductive? Rethinking the Fundamental Reasoning Abilities of LLMs</b>
-            </div>
-            <div class="publication-author">
-              Kewei Cheng, Jingfeng Yang, Haoming Jiang, Zhengyang Wang, Binxuan Huang, Ruirui Li, Shiyang Li, Zheng Li, Yifan Gao, Xian Li, Bing Yin, Yizhou Sun
-            </div>
-            <div class="publication-conf">
-              arXiv 2024. <a href="https://arxiv.org/abs/2408.00114">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[SIGMOD'24] COSMO: A Large-Scale E-commerce Common Sense Knowledge Generation and Serving System at Amazon</b>
-            </div>
-            <div class="publication-author">
-              Changlong Yu, Xin Liu, Jefferson Maia, Tianyu Cao, Yang Li, Yifan Gao, Yangqiu Song, Rahul Goutam, Haiyang Zhang, Bing Yin, Zheng Li
-            </div>
-            <div class="publication-conf">
-              SIGMOD 2024. <a href="https://assets.amazon.science/8f/0a/0bfafe8843bf98a007a5328f2ae2/cosmo-a-large-scale-e-commerce-common-sense-knowledge-generation-and-serving-system-at-amazon.pdf">[pdf]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NeurIPS'24 Benchmark] Shopping MMLU: A Massive Multi-Task Online Shopping Benchmark for Large Language Models</b>
-            </div>
-            <div class="publication-author">
-              Yilun Jin, Zheng Li, Chenwei Zhang, Tianyu Cao, Yifan Gao, Pratik Jayarao, Mao Li, Xin Liu, Ritesh Sarkhel, Xianfeng Tang, Haodong Wang, Zhengyang Wang, Wenju Xu, Jingfeng Yang, Qingyu Yin, Xian Li, Priyanka Nigam, Yi Xu, Kai Chen, Qiang Yang, Meng Jiang, Bing Yin
-            </div>
-            <div class="publication-conf">
-              NeurIPS 2024 Benchmark Track. <a href="https://arxiv.org/abs/2410.20745">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NeurIPS'23] Enhancing User Intent Capture in Session-Based Recommendation with Attribute Patterns</b>
-            </div>
-            <div class="publication-author">
-              Xin Liu, Zheng Li, Yifan Gao, Jingfeng Yang, Tianyu Cao, Zhengyang Wang, Bing Yin, Yangqiu Song
-            </div>
-            <div class="publication-conf">
-              NeurIPS 2023. <a href="https://arxiv.org/abs/2312.16199">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'23-Findings] Improving Consistency for Text Summarization with Energy Functions</b>
-            </div>
-            <div class="publication-author">
-              Qi Zeng, Qingyu Yin, Zheng Li, Yifan Gao, Sreyashi Nag, Zhengyang Wang, Bing Yin, Heng Ji, Chao Zhang
-            </div>
-            <div class="publication-conf">
-              EMNLP 2023 (Findings). <a href="https://aclanthology.org/2023.findings-emnlp.798.pdf">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'23-Findings] Knowledge-Selective Pretraining for Attribute Value Extraction</b>
-            </div>
-            <div class="publication-author">
-              Hui Liu, Qingyu Yin, Zhengyang Wang, Chenwei Zhang, Haoming Jiang, Yifan Gao, Zheng Li, Xian Li, Chao Zhang, Bing Yin, William Yang Wang, Xiaodan Zhu
-            </div>
-            <div class="publication-conf">
-              EMNLP 2023 (Findings). <a href="https://aclanthology.org/2023.findings-emnlp.542/">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[arXiv'23] Situated Natural Language Explanations</b>
-            </div>
-            <div class="publication-author">
-              Zining Zhu, Haoming Jiang, Jingfeng Yang, Sreyashi Nag, Chao Zhang, Jie Huang, Yifan Gao, Frank Rudzicz, Bing Yin
-            </div>
-            <div class="publication-conf">
-              arXiv:2308.14115. <a href="https://arxiv.org/abs/2308.14115">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[arXiv'23] CCGen: Explainable Complementary Concept Generation in E-Commerce</b>
-            </div>
-            <div class="publication-author">
-              Jie Huang&dagger;, Yifan Gao, Zheng Li, Jingfeng Yang, Yangqiu Song, Chao Zhang, Zining Zhu, Haoming Jiang, Kevin Chen-Chuan Chang, Bing Yin
-            </div>
-            <div class="publication-conf">
-              arXiv:2305.11480. <a href="https://arxiv.org/abs/2305.11480">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'23] Self-Consistent Chain-of-Thought Distillation</b>
-            </div>
-            <div class="publication-author">
-              Peifeng Wang, Zhengyang Wang, Zheng Li, Yifan Gao, Bing Yin and Xiang Ren
-            </div>
-            <div class="publication-conf">
-              ACL 2023, Outstanding Paper Award. <a href="https://aclanthology.org/2023.acl-long.304/">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'23-Findings] Graph Reasoning for Question Answering with Triplet Retrieval</b>
-            </div>
-            <div class="publication-author">
-              Shiyang Li&dagger;, Yifan Gao, Haoming Jiang, Qingyu Yin, Zheng Li, Xifeng Yan, Chao Zhang and Bing Yin
-            </div>
-            <div class="publication-conf">
-              ACL 2023 (Findings). <a href="https://aclanthology.org/2023.findings-acl.208.pdf">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'23-Findings] FolkScope: Intention Knowledge Graph Construction for Discovering E-commerce Commonsense</b>
-            </div>
-            <div class="publication-author">
-              Changlong Yu, Weiqi Wang, Xin Liu, Jiaxin Bai, Yangqiu Song, Zheng Li, Yifan Gao, Tianyu Cao, Bing Yin
-            </div>
-            <div class="publication-conf">
-              ACL 2023 (Findings). <a href="https://aclanthology.org/2023.findings-acl.76/">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[AI Open'23] Improving Task Generalization via Unified Schema Prompt</b>
-            </div>
-            <div class="publication-author">
-              Wanjun Zhong, Yifan Gao, Ning Ding, Zhiyuan Liu, Ming Zhou, Jiahai Wang, Jian Yin, Nan Duan
-            </div>
-            <div class="publication-conf">
-              AI Open, 2023. <a href="https://www.sciencedirect.com/science/article/pii/S266665102300013X">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[RecSys'22] Query Attribute Recommendation at Amazon Search</b>
-            </div>
-            <div class="publication-author">
-              Chen Luo, William Headean, Neela Avudaiappan, Haoming Jiang, Tianyu Cao, Qingyu Yin, Yifan Gao, Zheng Li, Rahul Goutam, Haiyang Zhang, Bing Yin
-            </div>
-            <div class="publication-conf">
-              RecSys 2022 (Industry Talk Proposal). <a href="https://www.amazon.science/publications/query-attribute-recommendation-at-amazon-search">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NAACL'22] ProQA: Structural Prompt-based Pre-training for Unified Question Answering</b>
-            </div>
-            <div class="publication-author">
-              Wanjun Zhong*, Yifan Gao*, Ning Ding, Yujia Qin, Zhiyuan Liu, Ming Zhou, Jiahai Wang, Jian Yin, Nan Duan
-            </div>
-            <div class="publication-conf">
-              NAACL 2022. <a href="https://arxiv.org/pdf/2205.04040.pdf">[arxiv]</a>
-              <a href="https://aclanthology.org/2022.naacl-main.313/">[paper]</a>
-              <a href="https://github.com/zhongwanjun/ProQA">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[NAACL'22-Findings] Retrieval-Augmented Multilingual Keyphrase Generation with Retriever-Generator Iterative Training</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Qingyu Yin, Zheng Li, Rui Meng, Tong Zhao, Bing Yin, Irwin King, Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              NAACL 2022 (Findings). <a href="https://arxiv.org/pdf/2205.10471.pdf">[arxiv]</a>
-              <a href="https://aclanthology.org/2022.findings-naacl.92/">[paper]</a>
-              <a href="https://github.com/Yifan-Gao/multilingual_keyphrase_generation">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[arXiv'21] Open-Retrieval Conversational Machine Reading</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Jingjing Li, Chien-Sheng Wu, Michael R. Lyu, Irwin King
-            </div>
-            <div class="publication-conf">
-              arXiv:2102.08633. <a href="https://arxiv.org/abs/2102.08633">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'21] Answering Ambiguous Questions through Generative Evidence Fusion and Round-Trip Prediction</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Henghui Zhu, Patrick Ng, Cicero Nogueira dos Santos, Zhiguo Wang, Feng Nan, Dejiao Zhang, Ramesh Nallapati, Andrew O. Arnold, Bing Xiang
-            </div>
-            <div class="publication-conf">
-              ACL 2021. <a href="https://arxiv.org/abs/2011.13137">[arxiv]</a>
-              <a href="https://github.com/amzn/refuel-open-domain-qa">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'20] Discern: Discourse-Aware Entailment Reasoning Network for Conversational Machine Reading</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Chien-Sheng Wu, Jingjing Li, Shafiq Joty, Steven C.H. Hoi, Caiming Xiong, Irwin King, Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              EMNLP 2020. <a href="https://www.aclweb.org/anthology/2020.emnlp-main.191.pdf">[paper]</a>
-              <a href="https://github.com/Yifan-Gao/Discern">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'20] Explicit Memory Tracker with Coarse-to-Fine Reasoning for Conversational Machine Reading</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Chien-Sheng Wu, Shafiq Joty, Caiming Xiong, Richard Socher, Irwin King, Michael R. Lyu, Steven C.H. Hoi
-            </div>
-            <div class="publication-conf">
-              ACL 2020. <a href="https://www.aclweb.org/anthology/2020.acl-main.88/">[paper]</a>
-              <a href="https://github.com/Yifan-Gao/explicit_memory_tracker">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[ACL'19] Interconnected Question Generation with Coreference Alignment and Conversation Flow Modeling</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Piji Li, Irwin King, Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              ACL 2019. <a href="https://www.aclweb.org/anthology/P19-1480.pdf">[paper]</a>
-              <a href="https://github.com/Yifan-Gao/conversational-QG">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'19] Improving Question Generation With to the Point Context</b>
-            </div>
-            <div class="publication-author">
-              Jingjing Li*, Yifan Gao*, Lidong Bing, Irwin King, Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              EMNLP 2019. <a href="https://www.aclweb.org/anthology/D19-1317.pdf">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[EMNLP'20-Findings] Dialogue Generation on Infrequent Sentence Functions via Structured Meta-Learning</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Piji Li, Wei Bi, Xiaojiang Liu, Michael R. Lyu, Irwin King
-            </div>
-            <div class="publication-conf">
-              Findings of ACL: EMNLP 2020. <a href="https://arxiv.org/abs/2010.01495">[arxiv]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[IJCAI'19] Difficulty Controllable Generation of Reading Comprehension Questions</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Lidong Bing, Wang Chen, Irwin King, Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              IJCAI 2019. <a href="https://www.ijcai.org/Proceedings/2019/0690.pdf">[paper]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[AAAI'19] Generating Distractors for Reading Comprehension Questions from Real Examinations</b>
-            </div>
-            <div class="publication-author">
-              Yifan Gao, Lidong Bing, Piji Li, Irwin King and Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              AAAI 2019. <a href="https://aaai.org/ojs/index.php/AAAI/article/view/4606">[paper]</a>
-              <a href="https://github.com/Yifan-Gao/Distractor-Generation-RACE">[code]</a>
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">
-              <b>[AAAI'19] Title-Guided Encoding for Keyphrase Generation</b>
-            </div>
-            <div class="publication-author">
-              Wang Chen, Yifan Gao, Jiani Zhang, Irwin King, Michael R. Lyu
-            </div>
-            <div class="publication-conf">
-              AAAI 2019. <a href="https://aaai.org/ojs/index.php/AAAI/article/view/4587">[paper]</a>
-            </div>
-          </li>
-        </ul>
-        <script>
-          function togglePapers() {
-            var el = document.getElementById('extra-papers');
-            var btn = document.getElementById('toggle-papers-btn');
-            if (el.style.display === 'none') {
-              el.style.display = 'block';
-              btn.textContent = 'Show fewer papers';
-            } else {
-              el.style.display = 'none';
-              btn.textContent = 'Show all papers';
-            }
-          }
-        </script>
-      </div>
-      <div class="row-fluid content-header text-left">
-        <h2>Awards & Honors</h2>
-      </div>
-      <div class="row">
+      </section>
+
+      <section class="page-section" id="awards" aria-labelledby="awards-title">
+        <div class="section-heading">
+          <h2 id="awards-title">Awards &amp; Honors</h2>
+        </div>
+        <div class="section-body">
         <ul>
         <li><a href="https://2023.aclweb.org/program/best_papers/#:~:text=SCOTT%3A%20Self%2DConsistent%20Chain%2Dof%2DThought%20Distillation%0APeifeng%20Wang%2C%20Zhengyang%20Wang%2C%20Zheng%20Li%2C%20Yifan%20Gao%2C%20Bing%20Yin%20and%20Xiang%20Ren">ACL 2023 Outstanding Paper Award, 2023</a></li>
-        <li>Global Top 100 Chinese Rising Stars in Artificial Intelligence, by <a href="https://scolary.com/tools/baidu-scholar">Baidu Scholar</a>, 2021. 
-        [<a href="https://mp.weixin.qq.com/s/v7ITiZXOJiDUbPlRlcqQRA">Related News (Chinese)</a>] 
-        [<a href="https://www.cse.cuhk.edu.hk/news/achievements/mr-yifan-gao-was-selected-as-top-100-chinese-new-stars-in-artificial-intelligence-by-baidu-scholar/">Related News</a>] </li>
         <!-- <li>National Scholarship, Ministry of Education of the P. R. China, 2014</li> -->
         </ul>
-      </div>
-      <div class="row-fluid content-header text-left">
-        <h2>Interns Hosted</h2>
-      </div>
-      <div class="row">
+        </div>
+      </section>
+
+      <section class="page-section" id="mentoring" aria-labelledby="mentoring-title">
+        <div class="section-heading">
+          <h2 id="mentoring-title">Interns Hosted</h2>
+        </div>
+        <div class="section-body">
         <ul>
         <li><a href="https://www.linkedin.com/in/jie-huang-4b0104151/">Jie Huang</a>, PhD@UIUC, 2022 Summer</li>
         <li><a href="https://www.linkedin.com/in/shiyang-li-64ab67139">Shiyang Li</a>, PhD@UCSB, 2022 Fall</li>
@@ -682,58 +465,33 @@
         <li><a href="https://www.linkedin.com/in/chun-kit-chan-9710/">Jacky Chan</a>, PhD@HKUST, 2025 Spring</li>
         <li><a href="https://www.linkedin.com/in/zixuan-z-zhang/">Zixuan Zhang</a>, PhD@GaTech, 2026 Spring</li>
         </ul>
-      </div>
-      <div class="row-fluid content-header text-left">
-        <h2>Academic Service</h2>
-      </div>
-      <div class="row">
-        <ul>
-        <li>Conference Area Chair:
-          <ul>
-            <li>ACL/EMNLP/NAACL: 2024, 2025, 2026</li>
-            <li>AMLC (Amazon Machine Learning Conference): 2024, 2025</li>
-            <!-- <li>IJCAI: 2021</li> -->
-          </ul>
-        </li>
-        <!--<li>Journal Reviewer:
-          <ul>
-            <li>ACM Transactions on Intelligent Systems and Technology (TIST)</li>
-            <li>Neurocomputing</li>
-            <li>Neural Networks (NN)</li>
-            <li>Natural Language Engineering</li>
-            <li>IEEE/ACM Transactions on Audio Speech and Language Processing (TASLP)</li>
-          </ul>
-        </li>-->
-<!--        <li>Conference PC Member:
-          <ul>
-            <li>ACL: 2020, 2021, 2022, 2023</li>
-            &lt;!&ndash; <li>ACL Rolling Review: 2021, 2022</li> &ndash;&gt;
-            <li>EMNLP: 2020, 2021</li>
-            <li>NAACL: 2021, 2022</li>
-            <li>ICML: 2020, 2021, 2022, 2023</li>
-            <li>NeurIPS: 2021, 2022, 2023</li>
-            <li>ICLR: 2021, 2022, 2023</li>
-            <li>AAAI: 2019, 2020, 2021, 2022, 2023</li>
-            <li>IJCAI: 2021,2022</li>
-          </ul>
-        </li>-->
-        </ul>
-      </div>
-      <!-- Footer -->
-      <footer>
-        &copy;
-        Last modified on: 
-        <script language="Javascript">
-          var theDate = new Date(document.lastModified).toISOString().substr(0,7)
-          document.write(theDate);
-        </SCRIPT>
-        <a href="#top">To top <i class="icon-arrow-up"></i></a>
-      </footer>
-    </div>
+        </div>
+      </section>
 
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="js/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-    <script src="js/bootstrap.min.js"></script>
+      <section class="page-section" id="service" aria-labelledby="service-title">
+        <div class="section-heading">
+          <h2 id="service-title">Academic Service</h2>
+        </div>
+        <div class="section-body">
+          <h3 class="service-role">Conference Area Chair</h3>
+          <dl class="service-venues">
+            <div>
+              <dt>ACL, EMNLP, and NAACL</dt>
+              <dd>2024–2026</dd>
+            </div>
+            <div>
+              <dt>Amazon Machine Learning Conference (AMLC)</dt>
+              <dd>2024–2025</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="shell site-footer">
+      <span>&copy; Yifan Gao</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
   </body>
 </html>
